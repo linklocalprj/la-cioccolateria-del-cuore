@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Cioccolateria del Cuore</title>
+
+  <!-- Icone Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Font & Stili -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<!-- SECTION 1: Navigation Bar -->
+<nav>
+  <!-- a. Logo -->
+  <div class="logo">
+    <!-- Sostituisci con il tuo logo .png rotondo -->
+    <img src="img/logo.png" alt="Logo La Cioccolateria del Cuore">
+  </div>
+
+  <!-- HAMBURGER MOBILE -->
+  <a href="#mobile-menu" class="hamburger-icon" aria-label="Apri menu">
+    <i class="bi bi-list"></i>
+  </a>
+
+  <!-- MENU MOBILE -->
+  <div class="mobile-menu" id="mobile-menu">
+    <!-- Chiudi -->
+    <a href="#" class="close-icon" id="close-icon" aria-label="Chiudi menu">
+      <i class="bi bi-x"></i>
+    </a>
+
+    <!-- Link navigazione -->
+    <div class="nav-links" id="nav-links">
+      <a href="#hero-section">Home</a>
+      <a href="#product-section">Il nostro assortimento</a>
+      <a href="#about-us-section">Chi siamo</a>
+      <a href="#location-section">Vieni a trovarci</a>
+      <a href="#footer-contatti">Contatti</a>
+    </div>
+
+    <!-- Link autenticazione (facoltativi) -->
+    <div class="auth-links" id="auth-links">
+      <a href="#">Accedi</a>
+      <a href="#">Registrati</a>
+    </div>
+  </div>
+
+  <!-- Torna su -->
+  <a href="#top" class="back-button" aria-label="Torna su">
+    <div><i class="bi bi-arrow-up"></i></div>
+  </a>
+
+  <!-- NAV DESKTOP -->
+  <div class="nav-buttons" id="#top">
+    <button><a href="#hero-section">Home</a></button>
+    <button><a href="#product-section">Il nostro assortimento</a></button>
+    <button><a href="#about-us-section">Chi siamo</a></button>
+    <button><a href="#location-section">Vieni a trovarci</a></button>
+    <button><a href="#footer-contatti">Contatti</a></button>
+
+    <!-- Autenticazione (facoltativa) -->
+    <div class="auth-buttons">
+      <button>Accedi</button>
+      <button>Registrati</button>
+    </div>
+  </div>
+</nav>
+
+<!-- SECTION 2: Hero -->
+<section class="hero" id="hero-section">
+  <!-- Immagine hero (sostituisci quando vuoi) -->
+  <img src="https://images.pexels.com/photos/691152/pexels-photo-691152.jpeg?w=1920&h=700&fit=crop" alt="Vetrina con praline artigianali">
+
+  <div class="hero-content">
+    <h1 class="hero-large-text">La Cioccolateria del Cuore</h1>
+    <p class="hero-small-text">
+      Praline artigianali, tavolette monorigine e piccole coccole al cacao.  
+      Ogni creazione nasce da ricette di famiglia e materie prime selezionate.
+    </p>
+    <div class="hero-button">
+      <button>Scopri di più</button>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: About Us -->
+<section class="about-us" id="about-us-section">
+  <div class="about-container">
+    <div class="about-image">
+      <!-- Immagine laboratorio -->
+      <img src="https://images.pexels.com/photos/271458/pexels-photo-271458.jpeg" alt="Laboratorio di cioccolato artigianale">
+    </div>
+
+    <div class="about-content">
+      <h2 class="about-title">Chi siamo</h2>
+
+      <p class="about-Flos1">
+        Siamo una piccola bottega di cioccolato artigianale nata dall’amore per le cose buone e fatte a mano.  
+        Selezioniamo cacao di pregio e creiamo praline, dragées e creme spalmabili con ingredienti naturali.
+      </p>
+
+      <p class="about-Flos2">
+        Ogni stagione proponiamo gusti speciali e box regalo personalizzate.  
+        Amiamo condividere la nostra passione con degustazioni e mini‑workshop dedicati.
+      </p>
+
+      <p class="about-Flos3">
+        Il nostro locale profuma di cacao: vieni a trovarci e lasciati guidare tra consistenze, ripieni e percentuali.
+      </p>
+
+      <button class="about-button">La nostra storia</button>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: Product/Menu -->
+<section class="product" id="product-section">
+  <h2 class="product-title">Cosa trovi da noi</h2>
+
+  <div class="offer-items">
+    <!-- 1: Praline -->
+    <div class="product-image">
+      <img src="img/praline.png" alt="Praline assortite">
+      <div class="product-button"><button>Praline</button></div>
+    </div>
+
+    <!-- 2: Tavolette -->
+    <div class="product-image">
+      <img src="https://images.pexels.com/photos/918328/pexels-photo-918328.jpeg" alt="Tavolette di cioccolato">
+      <div class="product-button"><button>Tavolette</button></div>
+    </div>
+
+    <!-- 3: Bevande calde -->
+    <div class="product-image">
+      <img src="https://images.pexels.com/photos/15455285/pexels-photo-15455285.jpeg" alt="Cioccolata calda e caffè">
+      <div class="product-button"><button>Bevande calde</button></div>
+    </div>
+
+    <!-- 4: Confezioni regalo -->
+    <div class="product-image">
+      <img src="https://images.pexels.com/photos/21581347/pexels-photo-21581347.jpeg" alt="Scatole regalo al cioccolato">
+      <div class="product-button"><button>Confezioni regalo</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: Reviews -->
+<section class="reviews">
+  <div class="review-box">
+    <h2 class="review-title">Cosa dicono i nostri clienti</h2>
+
+    <div class="content">
+      <div class="review-container">
+        <!-- Review 1 -->
+        <div class="review-card1">
+          <div class="profile-icon">
+            <img src="https://i.imgur.com/TOotNfV.png" alt="Profilo utente">
+          </div>
+          <h4 class="customer-username">Sara B.</h4>
+          <p class="review-text">
+            «Praline incredibili e personale gentilissimo. La crema spalmabile al fondente è pazzesca!»
+          </p>
+          <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card2">
+          <div class="profile-icon">
+            <img src="https://i.imgur.com/TOotNfV.png" alt="Profilo utente">
+          </div>
+          <h4 class="customer-username">Luca R.</h4>
+          <p class="review-text">
+            «Degustazione super! Ho scoperto origini e profumi che non avevo mai provato prima.»
+          </p>
+          <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        </div>
+      </div>
+
+      <!-- Bottone laterale -->
+      <div class="view-more">
+        <button class="view-more-button">Leggi altre recensioni</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: Location -->
+<section class="location" id="location-section">
+  <h2 class="location-title">Dove siamo</h2>
+
+  <div class="find-us-box">
+    <div class="information">
+      <div class="address-details">
+        <p class="address">
+          <strong>Indirizzo bottega:</strong><br>
+          Via del Cacao 12, 00100 Roma (RM)
+        </p>
+
+        <p class="open-hours">
+          <strong>Orari di apertura:</strong><br>
+          Mar–Sab (10:00 – 19:30) — Dom (10:30 – 13:00) — Lun chiuso
+        </p>
+
+        <p class="contact-numbers">
+          <strong>Contatti:</strong><br>
+          Tel. 06 1234 5678 — WhatsApp 320 111 22 33
+        </p>
+
+        <div class="direction-button">
+          <button>Ottieni indicazioni</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="FLOS-shop">
+      <!-- Foto negozio -->
+      <img src="https://images.pexels.com/photos/8105105/pexels-photo-8105105.jpeg" alt="Esterno bottega Cioccolateria">
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7: Community Engagement -->
+<section class="community-engagement">
+  <h2 class="community-title">Unisciti alla nostra community</h2>
+
+  <div class="community-container">
+    <!-- Blocco 1: Degustazione -->
+    <div class="community-block">
+      <div class="event-image">
+        <img src="https://images.pexels.com/photos/4533909/pexels-photo-4533909.jpeg" alt="Degustazione di cioccolato">
+      </div>
+      <div class="community-content">
+        <h3 class="content-title">Evento in arrivo: Degustazione Monorigine</h3>
+        <p class="content-text">
+          Assaggia 5 origini diverse e scopri aromi, percentuali e abbinamenti.
+        </p>
+        <div class="community-button"><button>Prenota ora</button></div>
+      </div>
+    </div>
+
+    <!-- Blocco 2: Donazioni -->
+    <div class="community-block">
+      <div class="program-image">
+        <img src="https://images.pexels.com/photos/15550423/pexels-photo-15550423.jpeg" alt="Programma solidale">
+      </div>
+      <div class="community-content">
+        <h3 class="content-title">Solidale: Un cuore di cacao</h3>
+        <p class="content-text">
+          Ogni mese devolviamo parte delle vendite a iniziative locali per famiglie.
+        </p>
+        <div class="community-button"><button>Partecipa</button></div>
+      </div>
+    </div>
+
+    <!-- Blocco 3: Workshop -->
+    <div class="community-block">
+      <div class="workshop-image">
+        <img src="https://images.pexels.com/photos/6036360/pexels-photo-6036360.jpeg" alt="Workshop al cioccolato">
+      </div>
+      <div class="community-content">
+        <h3 class="content-title">Workshop: Crea la tua pralina</h3>
+        <p class="content-text">
+          Laboratorio pratico per imparare i passaggi base e personalizzare il ripieno.
+        </p>
+        <div class="community-button"><button>Iscriviti</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 8: FAQS -->
+<section class="faqs">
+  <h2 class="faq-title">Domande frequenti</h2>
+  <ul class="faq-list">
+    <li class="faq-item">
+      Quali sono i vostri orari di apertura?
+      <i class="bi bi-arrow-down-circle-fill faq-icon" aria-hidden="true"></i>
+    </li>
+    <li class="faq-item">
+      Dove si trova la cioccolateria?
+      <i class="bi bi-arrow-down-circle-fill faq-icon" aria-hidden="true"></i>
+    </li>
+    <li class="faq-item">
+      È possibile prenotare degustazioni o workshop?
+      <i class="bi bi-arrow-down-circle-fill faq-icon" aria-hidden="true"></i>
+    </li>
+    <li class="faq-item">
+      Fate spedizioni o ritiro in negozio?
+      <i class="bi bi-arrow-down-circle-fill faq-icon" aria-hidden="true"></i>
+    </li>
+  </ul>
+</section>
+
+<!-- SECTION 9: Reservation -->
+<section class="reservation">
+  <div class="form-image">
+    <h2 class="form-title">Prenotazione</h2>
+
+    <form>
+      <div class="form-group">
+        <label class="form-label" for="name"><strong>Nome</strong></label>
+        <input class="form-input" type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="email"><strong>Email</strong></label>
+        <input class="form-input" type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="contact"><strong>Telefono</strong></label>
+        <input class="form-input" type="tel" id="contact" name="contact" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="date"><strong>Data</strong></label>
+        <input class="form-input" type="date" id="date" name="date" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="time"><strong>Orario</strong></label>
+        <input class="form-input" type="time" id="time" name="time" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="guest"><strong>Numero di persone</strong></label>
+        <input class="form-input" type="number" id="guest" name="guest" required>
+      </div>
+
+      <div class="submit-button">
+        <button type="submit">Prenota ora</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FINAL SECTION: Footer -->
+<footer id="footer-contatti">
+  <div class="footer-logo">
+    <img src="img/banner.png" alt="Logo La Cioccolateria del Cuore">
+  </div>
+
+  <!-- 5 colonne (puoi lasciare così o personalizzare) -->
+  <div class="columns">
+    <div class="footer-column-1">
+      <h3>Assortimento</h3>
+      <ul>
+        <li>Praline</li>
+        <li>Tavolette</li>
+        <li>Bevande calde</li>
+        <li>Confezioni regalo</li>
+      </ul>
+    </div>
+
+    <div class="footer-column-2">
+      <h3>La bottega</h3>
+      <ul>
+        <li>Chi siamo</li>
+        <li>Lavora con noi</li>
+        <li>Eventi</li>
+        <li>Collaborazioni</li>
+      </ul>
+    </div>
+
+    <div class="footer-column-3">
+      <h3>Visita</h3>
+      <ul>
+        <li>Orari</li>
+        <li>Come arrivare</li>
+        <li>Contatti</li>
+      </ul>
+    </div>
+
+    <div class="footer-column-4">
+      <h3>Supporto</h3>
+      <ul>
+        <li>FAQ</li>
+        <li>Ordini</li>
+        <li>Privacy</li>
+        <li>Termini</li>
+      </ul>
+    </div>
+
+    <div class="footer-column-5">
+      <h3>Seguici</h3>
+      <ul>
+        <li><i class="bi bi-instagram"></i>Instagram</li>
+        <li><i class="bi bi-facebook"></i>Facebook</li>
+        <li><i class="bi bi-envelope-fill"></i>Newsletter</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="copyright-text">Copyright © 2025 La Cioccolateria del Cuore. Tutti i diritti riservati.</p>
+</footer>
+
+</body>
+</html>
